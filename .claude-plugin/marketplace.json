@@ -10,9 +10,9 @@
   "plugins": [
     {
       "name": "resume-job-sync",
-      "source": "./",
+      "source": "./plugin",
       "description": "Matches your resume to target jobs and LinkedIn, then tells you exactly which skills, projects and certifications to surface or add.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Jai Kushwaha"
       },

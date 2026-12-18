@@ -1,6 +1,6 @@
 {
   "name": "resume-job-sync",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Matches your resume to target jobs and LinkedIn, then tells you exactly which skills, projects and certifications to surface or add.",
   "author": {
     "name": "Jai Kushwaha",

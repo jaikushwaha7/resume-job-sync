@@ -4,7 +4,7 @@
 
 <p align="center"><b>Matches your resume to target jobs and LinkedIn, then tells you exactly which skills, projects and certifications to surface or add.</b></p>
 
-<p align="center">A plugin for Claude and Claude Code · v1.0.0 · MIT · <a href="TEST_REPORT.md">tested 2026-12-18</a></p>
+<p align="center">A plugin for Claude and Claude Code · v1.0.1 · MIT · <a href="TEST_REPORT.md">tested 2026-12-18</a></p>
 
 ## What it does
 
@@ -73,9 +73,9 @@ Worth a look if you want more job-search automation (credited here, not included
 
 | Path | Purpose |
 |---|---|
-| `.claude-plugin/plugin.json` | Plugin manifest |
+| `plugin/` | The plugin: `.claude-plugin/plugin.json`, `skills/resume-job-sync/` (`SKILL.md` and its references), README, license, icon. This is the folder submitted to the Claude directory |
 | `.claude-plugin/marketplace.json` | Lets Claude Code install it straight from this repo |
-| `skills/resume-job-sync/` | The skill (`SKILL.md` and its references) |
+
 | `assets/icon.*` | Icon |
 | `docs/documentation.html` | Documentation page |
 | `dist/` | Ready-to-upload packages |
