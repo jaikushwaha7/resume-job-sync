@@ -1,0 +1,30 @@
+{
+  "name": "resume-job-sync",
+  "owner": {
+    "name": "Jai Kushwaha",
+    "url": "https://github.com/jaikushwaha7"
+  },
+  "metadata": {
+    "description": "Matches your resume to target jobs and LinkedIn, then tells you exactly which skills, projects and certifications to surface or add."
+  },
+  "plugins": [
+    {
+      "name": "resume-job-sync",
+      "source": "./",
+      "description": "Matches your resume to target jobs and LinkedIn, then tells you exactly which skills, projects and certifications to surface or add.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jai Kushwaha"
+      },
+      "license": "MIT",
+      "keywords": [
+        "resume",
+        "linkedin",
+        "skills",
+        "job-search",
+        "career"
+      ],
+      "homepage": "https://github.com/jaikushwaha7/resume-job-sync"
+    }
+  ]
+}

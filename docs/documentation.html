@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume Job Sync: documentation</title>
+<style>
+:root{--a:#E8863A;--b:#8A3B12;--fg:#1b1d24;--mut:#5b6170;--line:#e3e6ee;--bg:#f6f7fb}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--a)}header{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;padding:56px 24px 48px}
+.w{max-width:960px;margin:0 auto}header .w{display:flex;gap:28px;align-items:center}
+header img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{margin:0 0 6px;font-size:clamp(28px,4vw,42px);letter-spacing:-.02em}header p{margin:0;opacity:.92;font-size:18px;max-width:640px}
+.meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}.meta span,.meta a{background:rgba(255,255,255,.16);border-radius:99px;padding:3px 12px;font-size:13px;color:#fff;text-decoration:none}
+main{padding:8px 24px 64px}section{margin-top:40px}h2{font-size:22px;margin:0 0 14px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;border-top:4px solid var(--a)}.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0;color:var(--mut);font-size:14.5px}
+ol,ul{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 40px;margin:0}li{margin:4px 0}
+.chip{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;margin:0 8px 8px 0;font-size:14px}
+.note{background:#fff8e6;border:1px solid #f3d58a;border-radius:14px;padding:14px 18px}
+code,pre{background:#eef0f6;border-radius:6px;padding:1px 6px;font-size:.92em}pre{padding:12px 14px;overflow:auto}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:24px}
+</style></head><body>
+<header><div class="w"><img src="../assets/icon.png" alt=""><div><h1>Resume Job Sync</h1><p>Matches your resume to target jobs and LinkedIn, then tells you exactly which skills, projects and certifications to surface or add.</p>
+<div class="meta"><span>Plugin · 1 skill</span><span>v1.0.0</span><span>by Jai Kushwaha</span><a href="https://github.com/jaikushwaha7/resume-job-sync">GitHub</a></div></div></div></header>
+<main class="w">
+<section><h2>What it does</h2><p>Turns &#x27;what should I add to my resume?&#x27; into an evidence-based sync report. It extracts every requirement from one or more postings, maps each to your resume and other evidence (shown, hidden, partial, missing, gate), and recommends changes in four buckets: surface what&#x27;s already true, feature or build projects, certifications worth the time, and better framing of your work. It then lines up your LinkedIn profile with the CV, handing off to the linkedin-skills plugin when installed.</p></section>
+<section><h2>Benefits</h2><div class="grid"><div class="card"><h3>Quick wins first</h3><p>Finds things that are true but hidden from your CV and gives exact wording in the employer&#x27;s vocabulary, with no new work needed.</p></div><div class="card"><h3>Reads the market, not one ad</h3><p>With several postings it counts what employers actually ask for, so you invest in skills that recur.</p></div><div class="card"><h3>Honest by design</h3><p>It never adds an unproven claim; gaps become projects or named gaps, and uncertain facts get a Confirm placeholder.</p></div><div class="card"><h3>Certifications only when they pay</h3><p>Recommends a certification only when postings ask for it or it cheaply proves a missing skill, and checks current price and duration.</p></div><div class="card"><h3>Consistent LinkedIn</h3><p>Field-by-field comparison of headline, titles, dates and top skills, because recruiters check both.</p></div><div class="card"><h3>A measurable result</h3><p>Must-have coverage now versus after surfacing, plus the top three changes ranked by impact and effort.</p></div></div></section>
+<section><h2>How it works</h2><ol><li>Gather the resume, one or more postings, LinkedIn text or PDF, and any portfolio evidence</li><li>Extract each requirement with type, weight and the employer&#x27;s exact words; merge and count across postings</li><li>Map each requirement: shown, hidden, partial, missing or gate; compute coverage</li><li>Recommend in four buckets: surface, projects, certifications, work framing; rank by demand and effort</li><li>Compare resume and LinkedIn field by field; hand off to linkedin-skills if installed</li><li>Deliver the sync report (saved to the job vault when connected) with the top three changes and items to confirm</li></ol></section>
+<section><h2>Say this to use it</h2><span class='chip'>How should I improve my resume for this job? &lt;URL&gt;</span><span class='chip'>What skills or certifications should I add for data analyst roles?</span><span class='chip'>Sync my resume with my LinkedIn</span><span class='chip'>Here are 4 postings, what am I missing?</span></section>
+<section><h2>Requirements</h2><ul><li>Your resume (file or text)</li><li>One or more job postings (URL or text)</li><li>Optional: LinkedIn profile text or PDF export; the linkedin-skills plugin for profile rewrites</li></ul></section>
+<section><h2>Install</h2><ol><li>Download <a href="https://github.com/jaikushwaha7/resume-job-sync/raw/main/dist/resume-job-sync.plugin"><code>resume-job-sync.plugin</code></a> or the skill alone, <a href="https://github.com/jaikushwaha7/resume-job-sync/raw/main/dist/resume-job-sync-skill.zip"><code>resume-job-sync-skill.zip</code></a>.</li><li>Open <b>claude.ai/plugins</b>, select <b>Add › Upload plugin</b>, and choose the file.</li><li>Turn it on, then use it from <b>+ › Plugins</b> or the <code>/</code> menu.</li></ol>
+<p>Claude Code:</p><pre>/plugin install resume-job-sync --marketplace jaikushwaha7/resume-job-sync</pre></section>
+<section><h2>Privacy</h2><div class="note">The body is mostly a copied README from the Gsync/jobsync repository. Credit that project if you share it, and consider rewriting the description (see TEST_REPORT.md).</div></section>
+<section><h2>Testing</h2><p>Every release is validated against the plugin directory's rules and load-tested. See <a href="../TEST_REPORT.md">TEST_REPORT.md</a>.</p></section>
+</main><footer>Resume Job Sync · <a href="https://github.com/jaikushwaha7/resume-job-sync">jaikushwaha7/resume-job-sync</a> · MIT</footer></body></html>
